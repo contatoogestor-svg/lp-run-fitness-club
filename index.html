@@ -1,0 +1,1876 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Run Fitness Club — Academia Premium no Trindade | Florianópolis</title>
+  <meta name="description" content="Academia premium no Trindade com estacionamento grátis, 9 alunos por professor, bioimpedância ilimitada e sem lotação. Agende sua aula experimental gratuita!" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- GTM -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5XXWF3MQ');</script>
+
+  <style>
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    :root {
+      --green:      #F9D83A;
+      --green-dark: #E8C820;
+      --green-glow: rgba(249, 216, 58, 0.15);
+      --bg:         #0A0A0A;
+      --bg2:        #111111;
+      --bg3:        #1A1A1A;
+      --border:     rgba(255,255,255,0.08);
+      --white:      #FFFFFF;
+      --gray:       #A1A1AA;
+      --gray2:      #71717A;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: var(--bg);
+      color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Montserrat', sans-serif;
+      line-height: 1.2;
+    }
+
+    img { display: block; max-width: 100%; }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* ===== UTILITIES ===== */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--green);
+      background: var(--green-glow);
+      border: 1px solid rgba(34,197,94,0.3);
+      border-radius: 100px;
+      padding: 5px 14px;
+      margin-bottom: 16px;
+    }
+
+    .section-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 12px;
+    }
+
+    /* ===== CTA BUTTONS ===== */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--green);
+      color: #111;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      padding: 18px 36px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      box-shadow: 0 0 30px rgba(34,197,94,0.35);
+      text-decoration: none;
+    }
+
+    .btn-primary:hover {
+      background: #E8C820;
+      transform: translateY(-2px);
+      box-shadow: 0 0 45px rgba(249,216,58,0.5);
+    }
+
+    .btn-primary:active { transform: translateY(0); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: transparent;
+      color: var(--white);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      padding: 16px 32px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.2);
+      cursor: pointer;
+      transition: all 0.25s ease;
+      text-decoration: none;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--green);
+      color: var(--green);
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 14px 0;
+      background: rgba(10,10,10,0.92);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      transition: all 0.3s;
+    }
+
+    header .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-img {
+      height: 38px;
+      width: auto;
+      /* logo é escura — invertemos para ficar branca no fundo preto */
+      filter: brightness(0) invert(1);
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--green);
+      color: #000;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      padding: 10px 20px;
+      border-radius: 6px;
+      transition: all 0.25s;
+      white-space: nowrap;
+    }
+
+    .header-cta:hover { background: var(--green-dark); }
+
+    /* ===== HERO ===== */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 100px 0 60px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 60% 40%, rgba(34,197,94,0.08) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 40% at 10% 80%, rgba(34,197,94,0.05) 0%, transparent 60%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .hero-eyebrow-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--green);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(1.3); }
+    }
+
+    .hero-eyebrow-text {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--green);
+    }
+
+    #hero h1 {
+      font-size: clamp(34px, 5vw, 56px);
+      font-weight: 900;
+      margin-bottom: 20px;
+      letter-spacing: -1px;
+    }
+
+    #hero h1 .highlight {
+      color: var(--green);
+      position: relative;
+    }
+
+    .hero-sub {
+      font-size: 17px;
+      color: var(--gray);
+      line-height: 1.7;
+      margin-bottom: 32px;
+      max-width: 460px;
+    }
+
+    .hero-bullets {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+
+    .hero-bullet {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--white);
+    }
+
+    .hero-bullet-icon {
+      width: 20px;
+      height: 20px;
+      background: var(--green);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .hero-bullet-icon svg { width: 11px; height: 11px; }
+
+    .hero-cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .hero-cta-note {
+      font-size: 12px;
+      color: var(--gray2);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Hero Visual */
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-card-main {
+      background: var(--bg3);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero-card-img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, #1a2a1a 0%, #0d1a0d 50%, #111 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Gym illustration pattern */
+    .gym-pattern {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(135deg, rgba(34,197,94,0.03) 25%, transparent 25%) -10px 0,
+        linear-gradient(225deg, rgba(34,197,94,0.03) 25%, transparent 25%) -10px 0,
+        linear-gradient(315deg, rgba(34,197,94,0.03) 25%, transparent 25%),
+        linear-gradient(45deg,  rgba(34,197,94,0.03) 25%, transparent 25%);
+      background-size: 20px 20px;
+      background-color: #0f1a0f;
+    }
+
+    .gym-center-text {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+
+    .gym-big-number {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 80px;
+      font-weight: 900;
+      color: var(--green);
+      line-height: 1;
+      opacity: 0.15;
+    }
+
+    .gym-icon-group {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .gym-main-icon { opacity: 0.9; }
+
+    .hero-card-info {
+      padding: 20px 24px;
+    }
+
+    .hero-card-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .hero-card-sub {
+      font-size: 13px;
+      color: var(--gray);
+    }
+
+    /* Hero Visual wrapper — garante posicionamento dos badges */
+    .hero-visual {
+      position: relative;
+    }
+
+    /* Floating badges */
+    .float-badge {
+      position: absolute;
+      background: rgba(15, 15, 15, 0.92);
+      border: 1px solid rgba(249, 216, 58, 0.25);
+      border-radius: 12px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+      z-index: 10;
+      animation: floatBadge 3s ease-in-out infinite;
+    }
+
+    @keyframes floatBadge {
+      0%, 100% { transform: translateY(0px); }
+      50%       { transform: translateY(-7px); }
+    }
+
+    .float-badge-1 {
+      top: 16px;
+      right: -10px;
+      animation-delay: 0s;
+    }
+
+    .float-badge-2 {
+      bottom: 80px;
+      left: -10px;
+      animation-delay: 1.5s;
+    }
+
+    .float-badge-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--white);
+      white-space: nowrap;
+    }
+
+    .float-badge-sub {
+      font-size: 10px;
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    /* ===== HERO SLIDESHOW ===== */
+    .hero-slideshow-wrap {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      aspect-ratio: 4/5;
+      box-shadow: 0 32px 80px rgba(0,0,0,0.6);
+    }
+
+    .hero-slideshow {
+      position: absolute;
+      inset: 0;
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transition: opacity 1.2s ease;
+      transform: scale(1.05);
+      animation: none;
+    }
+
+    .slide.active {
+      opacity: 1;
+      animation: kenburns 5s ease-out forwards;
+    }
+
+    @keyframes kenburns {
+      0%   { transform: scale(1.08); }
+      100% { transform: scale(1.0); }
+    }
+
+    .slide-overlay {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 50%),
+        linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, transparent 30%);
+      z-index: 1;
+    }
+
+    .slide-info-tag {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(0,0,0,0.55);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 100px;
+      padding: 6px 14px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.85);
+      letter-spacing: 0.5px;
+    }
+
+    .slide-info-dot {
+      width: 7px;
+      height: 7px;
+      background: var(--green);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    .slide-dots {
+      position: absolute;
+      bottom: 48px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      display: flex;
+      gap: 6px;
+    }
+
+    .slide-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.35);
+      cursor: pointer;
+      transition: all 0.3s;
+      border: none;
+      padding: 0;
+    }
+
+    .slide-dot.active {
+      background: var(--green);
+      width: 20px;
+      border-radius: 3px;
+    }
+
+    .slide-progress-bar {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: rgba(255,255,255,0.15);
+      z-index: 2;
+    }
+
+    .slide-progress-fill {
+      height: 100%;
+      background: var(--green);
+      width: 0%;
+      transition: width linear;
+    }
+
+    .float-badge-icon-wrap {
+      width: 30px;
+      height: 30px;
+      background: var(--green);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #111;
+      flex-shrink: 0;
+    }
+
+    /* ===== SOCIAL PROOF BAR ===== */
+    #proof-bar {
+      background: var(--bg2);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 0;
+    }
+
+    .proof-bar-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+    }
+
+    .proof-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 0 16px;
+      position: relative;
+    }
+
+    .proof-item:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      height: 40px;
+      width: 1px;
+      background: var(--border);
+    }
+
+    .proof-number {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 30px;
+      font-weight: 900;
+      color: var(--green);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+
+    .proof-label {
+      font-size: 12px;
+      color: var(--gray);
+      font-weight: 500;
+    }
+
+    .stars-row {
+      display: flex;
+      gap: 2px;
+      justify-content: center;
+      margin-bottom: 4px;
+    }
+
+    .stars-row svg { width: 16px; height: 16px; color: #FBBF24; fill: #FBBF24; }
+
+    /* ===== PROBLEMA SECTION ===== */
+    #problema {
+      padding: 80px 0;
+    }
+
+    .problema-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    #problema h2 {
+      font-size: clamp(26px, 4vw, 40px);
+      font-weight: 900;
+      margin-bottom: 20px;
+      letter-spacing: -0.5px;
+    }
+
+    .problem-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .problem-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 15px;
+      color: var(--gray);
+      padding: 14px 16px;
+      background: var(--bg2);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .problem-item-x {
+      color: #EF4444;
+      font-size: 16px;
+      font-weight: 900;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .solution-box {
+      background: linear-gradient(135deg, rgba(34,197,94,0.1) 0%, rgba(34,197,94,0.03) 100%);
+      border: 1px solid rgba(34,197,94,0.2);
+      border-radius: 16px;
+      padding: 32px;
+    }
+
+    .solution-box h3 {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .solution-box h3 span { color: var(--green); }
+
+    .solution-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .solution-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .check-icon {
+      width: 20px;
+      height: 20px;
+      background: var(--green);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .check-icon svg { width: 11px; height: 11px; }
+
+    /* ===== DIFERENCIAIS ===== */
+    #diferenciais {
+      padding: 80px 0;
+      background: var(--bg2);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      font-size: 16px;
+      color: var(--gray);
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    .diferenciais-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .dif-card {
+      background: var(--bg3);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.3s;
+    }
+
+    .dif-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--green);
+      transform: scaleX(0);
+      transition: transform 0.3s;
+    }
+
+    .dif-card:hover { border-color: rgba(34,197,94,0.3); transform: translateY(-4px); }
+    .dif-card:hover::before { transform: scaleX(1); }
+
+    .dif-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--green-glow);
+      border: 1px solid rgba(34,197,94,0.2);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      font-size: 22px;
+    }
+
+    .dif-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .dif-desc {
+      font-size: 13px;
+      color: var(--gray);
+      line-height: 1.6;
+    }
+
+    .dif-tag {
+      display: inline-block;
+      margin-top: 12px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--green);
+      background: var(--green-glow);
+      padding: 3px 10px;
+      border-radius: 100px;
+    }
+
+    /* ===== MODALIDADES ===== */
+    #modalidades {
+      padding: 80px 0;
+    }
+
+    .modal-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .modal-card {
+      background: var(--bg2);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: all 0.3s;
+    }
+
+    .modal-card:hover { border-color: rgba(34,197,94,0.3); transform: translateY(-4px); }
+
+    .modal-thumb {
+      height: 180px;
+      background: linear-gradient(135deg, #111 0%, #1a1a1a 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 56px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .modal-thumb::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 60px;
+      background: linear-gradient(transparent, var(--bg2));
+    }
+
+    .modal-body { padding: 24px; }
+
+    .modal-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .modal-desc {
+      font-size: 13px;
+      color: var(--gray);
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+
+    .modal-features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .modal-feat-tag {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--green);
+      background: var(--green-glow);
+      padding: 4px 10px;
+      border-radius: 100px;
+    }
+
+    /* ===== DEPOIMENTOS ===== */
+    #depoimentos {
+      padding: 80px 0;
+      background: var(--bg2);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .dep-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .dep-card {
+      background: var(--bg3);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+
+    .dep-stars {
+      display: flex;
+      gap: 2px;
+      margin-bottom: 12px;
+    }
+
+    .dep-stars span { color: #FBBF24; font-size: 14px; }
+
+    .dep-text {
+      font-size: 14px;
+      color: var(--gray);
+      line-height: 1.7;
+      margin-bottom: 16px;
+      font-style: italic;
+    }
+
+    .dep-author {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .dep-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--green);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      color: #000;
+      flex-shrink: 0;
+    }
+
+    .dep-name {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .dep-role {
+      font-size: 12px;
+      color: var(--gray2);
+    }
+
+    .dep-google {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 24px;
+      justify-content: center;
+    }
+
+    .dep-google-label {
+      font-size: 12px;
+      color: var(--gray2);
+    }
+
+    /* ===== LOCALIZACAO ===== */
+    #localizacao {
+      padding: 80px 0;
+    }
+
+    .loc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    #localizacao h2 {
+      font-size: clamp(26px, 4vw, 38px);
+      font-weight: 900;
+      margin-bottom: 12px;
+    }
+
+    #localizacao p {
+      font-size: 15px;
+      color: var(--gray);
+      margin-bottom: 28px;
+    }
+
+    .loc-details {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .loc-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 14px;
+    }
+
+    .loc-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--green-glow);
+      border: 1px solid rgba(34,197,94,0.2);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .loc-item-label { font-size: 11px; color: var(--gray2); text-transform: uppercase; letter-spacing: 1px; }
+    .loc-item-value { font-weight: 600; font-size: 14px; }
+
+    .map-box {
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      height: 380px;
+      background: var(--bg2);
+    }
+
+    .map-box iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      filter: grayscale(30%) invert(5%);
+    }
+
+    /* ===== CTA FINAL ===== */
+    #cta-final {
+      padding: 80px 0;
+      background: var(--bg2);
+      border-top: 1px solid var(--border);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-glow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(34,197,94,0.07) 0%, transparent 70%);
+    }
+
+    #cta-final .container { position: relative; z-index: 1; }
+
+    #cta-final h2 {
+      font-size: clamp(30px, 5vw, 52px);
+      font-weight: 900;
+      letter-spacing: -1px;
+      margin-bottom: 16px;
+    }
+
+    #cta-final h2 span { color: var(--green); }
+
+    #cta-final p {
+      font-size: 17px;
+      color: var(--gray);
+      max-width: 520px;
+      margin: 0 auto 36px;
+    }
+
+    .cta-perks {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .cta-perk {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--gray);
+    }
+
+    .cta-perk-dot { color: var(--green); font-size: 16px; }
+
+    /* ===== FOOTER ===== */
+    footer {
+      padding: 40px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-copy {
+      font-size: 13px;
+      color: var(--gray2);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer-links a {
+      font-size: 13px;
+      color: var(--gray2);
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover { color: var(--green); }
+
+    .footer-socials {
+      display: flex;
+      gap: 12px;
+    }
+
+    .social-btn {
+      width: 36px;
+      height: 36px;
+      background: var(--bg3);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      transition: all 0.2s;
+    }
+
+    .social-btn:hover { border-color: var(--green); background: var(--green-glow); }
+
+    /* ===== WHATSAPP FLUTUANTE ===== */
+    .wpp-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--green);
+      color: #111;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 14px 22px;
+      border-radius: 50px;
+      box-shadow: 0 8px 32px rgba(249,216,58,0.45);
+      animation: float-wpp 3s ease-in-out infinite;
+      transition: transform 0.25s, box-shadow 0.25s;
+      text-decoration: none;
+    }
+
+    .wpp-float:hover {
+      transform: scale(1.06) !important;
+      box-shadow: 0 12px 40px rgba(249,216,58,0.6);
+      animation: none;
+    }
+
+    @keyframes float-wpp {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-6px); }
+    }
+
+    .wpp-float svg { width: 22px; height: 22px; flex-shrink: 0; }
+
+    /* ===== RESPONSIVO ===== */
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+      .hero-visual { display: none; }
+      .proof-bar-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+      .proof-item::after { display: none; }
+      .diferenciais-grid { grid-template-columns: repeat(2, 1fr); }
+      .modal-grid { grid-template-columns: 1fr; }
+      .dep-grid { grid-template-columns: 1fr; }
+      .problema-grid { grid-template-columns: 1fr; }
+      .loc-grid { grid-template-columns: 1fr; }
+      .map-box { height: 280px; }
+      .wpp-float span { display: none; }
+      .wpp-float { padding: 14px; border-radius: 50%; }
+    }
+
+    @media (max-width: 600px) {
+      .diferenciais-grid { grid-template-columns: 1fr; }
+      .proof-bar-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-inner { flex-direction: column; text-align: center; }
+      .header-cta { font-size: 11px; padding: 9px 14px; }
+      .logo-text { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- GTM noscript -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5XXWF3MQ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="container">
+    <div class="logo-wrap">
+      <img src="assets/logo.png" alt="Run Fitness Club" class="logo-img" />
+    </div>
+    <a class="header-cta" href="https://wa.me/5548996003372?text=Ol%C3%A1%2C+vim+atrav%C3%A9s+do+site+da+Run%2C+e+gostaria+de+agendar+uma+aula+experimental%21" target="_blank" rel="noopener">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+      Aula Grátis Agora
+    </a>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="container">
+    <div class="hero-grid">
+
+      <!-- Conteúdo -->
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <div class="hero-eyebrow-dot"></div>
+          <span class="hero-eyebrow-text">Academia Premium · Trindade, Floripa</span>
+        </div>
+
+        <h1>
+          A academia que<br/>
+          você vai <span class="highlight">querer<br/>frequentar</span>
+        </h1>
+
+        <p class="hero-sub">
+          Sem lotação. Sem fila. Com atenção real de professor para cada aluno.
+          Experimente gratuitamente e entenda por que somos a academia mais querida de Floripa.
+        </p>
+
+        <div class="hero-bullets">
+          <div class="hero-bullet">
+            <div class="hero-bullet-icon">
+              <svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 6 5 9 10 3"/></svg>
+            </div>
+            9 alunos por professor — atenção de verdade
+          </div>
+          <div class="hero-bullet">
+            <div class="hero-bullet-icon">
+              <svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 6 5 9 10 3"/></svg>
+            </div>
+            Estacionamento coberto gratuito
+          </div>
+          <div class="hero-bullet">
+            <div class="hero-bullet-icon">
+              <svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 6 5 9 10 3"/></svg>
+            </div>
+            Bioimpedância ilimitada inclusa no plano
+          </div>
+          <div class="hero-bullet">
+            <div class="hero-bullet-icon">
+              <svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 6 5 9 10 3"/></svg>
+            </div>
+            Equipamentos premium — sem fila nem aperto
+          </div>
+        </div>
+
+        <div class="hero-cta-group">
+          <a class="btn-primary" href="https://wa.me/5548996003372?text=Ol%C3%A1%2C+vim+atrav%C3%A9s+do+site+da+Run%2C+e+gostaria+de+agendar+uma+aula+experimental%21" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            Agendar Aula Experimental Grátis
+          </a>
+          <div class="hero-cta-note">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Sem compromisso · Resposta imediata pelo WhatsApp
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual — Slideshow cinematográfico -->
+      <div class="hero-visual">
+        <div class="hero-slideshow-wrap">
+
+          <!-- Slides -->
+          <div class="hero-slideshow">
+            <div class="slide active" style="background-image:url('assets/hero/01.jpg')"></div>
+            <div class="slide" style="background-image:url('assets/hero/02.jpg')"></div>
+            <div class="slide" style="background-image:url('assets/hero/03.jpg')"></div>
+            <div class="slide" style="background-image:url('assets/hero/04.jpg')"></div>
+            <div class="slide" style="background-image:url('assets/hero/05.jpg')"></div>
+            <div class="slide" style="background-image:url('assets/hero/06.jpg')"></div>
+            <div class="slide" style="background-image:url('assets/hero/07.jpg')"></div>
+            <div class="slide" style="background-image:url('assets/hero/08.jpg')"></div>
+            <div class="slide" style="background-image:url('assets/hero/09.jpg')"></div>
+          </div>
+
+          <!-- Overlay gradiente -->
+          <div class="slide-overlay"></div>
+
+          <!-- Info tag -->
+          <div class="slide-info-tag">
+            <div class="slide-info-dot"></div>
+            <span>Conheça a Run por dentro</span>
+          </div>
+
+          <!-- Dots de navegação -->
+          <div class="slide-dots" id="slideDots"></div>
+
+          <!-- Barra de progresso -->
+          <div class="slide-progress-bar">
+            <div class="slide-progress-fill" id="slideProgress"></div>
+          </div>
+        </div>
+
+        <!-- Float badges -->
+        <div class="float-badge float-badge-1">
+          <div class="float-badge-icon-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          </div>
+          <div>
+            <div class="float-badge-label">Estacionamento</div>
+            <div class="float-badge-sub">Coberto e Gratuito</div>
+          </div>
+        </div>
+
+        <div class="float-badge float-badge-2">
+          <div class="float-badge-icon-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div>
+            <div class="float-badge-label">9 alunos/professor</div>
+            <div class="float-badge-sub">Atenção de verdade</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== SOCIAL PROOF BAR ===== -->
+<section id="proof-bar">
+  <div class="container">
+    <div class="proof-bar-grid">
+
+      <div class="proof-item">
+        <div class="stars-row">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <div class="proof-number">4.9</div>
+        <div class="proof-label">Avaliação no Google</div>
+      </div>
+
+      <div class="proof-item">
+        <div class="proof-number">10+</div>
+        <div class="proof-label">Anos transformando vidas</div>
+      </div>
+
+      <div class="proof-item">
+        <div class="proof-number">9</div>
+        <div class="proof-label">Alunos por professor</div>
+      </div>
+
+      <div class="proof-item">
+        <div class="proof-number">3</div>
+        <div class="proof-label">Modalidades disponíveis</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROBLEMA ===== -->
+<section id="problema">
+  <div class="container">
+    <div class="problema-grid">
+
+      <div>
+        <div class="section-label">O Problema que a Run Resolve</div>
+        <h2>Cansado de academia que não funciona pra você?</h2>
+        <div class="problem-list">
+          <div class="problem-item">
+            <span class="problem-item-x">✕</span>
+            Academia lotada — fila pra usar o equipamento
+          </div>
+          <div class="problem-item">
+            <span class="problem-item-x">✕</span>
+            Professor para 30+ alunos ao mesmo tempo
+          </div>
+          <div class="problem-item">
+            <span class="problem-item-x">✕</span>
+            Equipamentos velhos ou quebrados
+          </div>
+          <div class="problem-item">
+            <span class="problem-item-x">✕</span>
+            Pagar caro sem ter atenção nem resultado
+          </div>
+          <div class="problem-item">
+            <span class="problem-item-x">✕</span>
+            Estressar no trânsito para depois não achar estacionamento
+          </div>
+        </div>
+      </div>
+
+      <div class="solution-box">
+        <h3>Na <span>Run Fitness Club</span>, é diferente</h3>
+        <div class="solution-list">
+          <div class="solution-item">
+            <div class="check-icon">
+              <svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 6 5 9 10 3"/></svg>
+            </div>
+            Máximo 9 alunos por professor — atenção real
+          </div>
+          <div class="solution-item">
+            <div class="check-icon">
+              <svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 6 5 9 10 3"/></svg>
+            </div>
+            Reserva de horário pelo app — nunca mais academia cheia
+          </div>
+          <div class="solution-item">
+            <div class="check-icon">
+              <svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 6 5 9 10 3"/></svg>
+            </div>
+            Estacionamento coberto e gratuito
+          </div>
+          <div class="solution-item">
+            <div class="check-icon">
+              <svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 6 5 9 10 3"/></svg>
+            </div>
+            Equipamentos premium — sem fila, sem espera
+          </div>
+          <div class="solution-item">
+            <div class="check-icon">
+              <svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 6 5 9 10 3"/></svg>
+            </div>
+            Bioimpedância ilimitada para acompanhar seus resultados
+          </div>
+          <div class="solution-item">
+            <div class="check-icon">
+              <svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="2 6 5 9 10 3"/></svg>
+            </div>
+            Ambiente acolhedor no coração do Trindade
+          </div>
+        </div>
+
+        <a class="btn-primary" style="margin-top:28px;width:100%;text-align:center;" href="https://wa.me/5548996003372?text=Ol%C3%A1%2C+vim+atrav%C3%A9s+do+site+da+Run%2C+e+gostaria+de+agendar+uma+aula+experimental%21" target="_blank" rel="noopener">
+          Quero experimentar a diferença →
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== DIFERENCIAIS ===== -->
+<section id="diferenciais">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Por que escolher a Run</div>
+      <h2>Diferenciais que você não encontra em outro lugar</h2>
+      <p>Academia de rede não chega perto. Conheça o que torna a Run a escolha premium do Trindade.</p>
+    </div>
+
+    <div class="diferenciais-grid">
+
+      <div class="dif-card">
+        <div class="dif-icon">🅿️</div>
+        <div class="dif-title">Estacionamento Coberto Grátis</div>
+        <div class="dif-desc">Nada de pagar pra estacionar ou dar voltas no quarteirão. Estacione no mesmo prédio e vá direto treinar.</div>
+        <span class="dif-tag">Exclusivo</span>
+      </div>
+
+      <div class="dif-card">
+        <div class="dif-icon">👥</div>
+        <div class="dif-title">9 Alunos por Professor</div>
+        <div class="dif-desc">Enquanto academias de rede têm 1 professor para 50+ pessoas, na Run cada professor cuida de até 9 alunos. Atenção real, resultado real.</div>
+        <span class="dif-tag">Semi-personalizado</span>
+      </div>
+
+      <div class="dif-card">
+        <div class="dif-icon">⚖️</div>
+        <div class="dif-title">Bioimpedância Ilimitada</div>
+        <div class="dif-desc">Balança de bioimpedância de alta precisão disponível para você usar quando quiser, sem custo extra. Acompanhe sua evolução de perto.</div>
+        <span class="dif-tag">Incluso no plano</span>
+      </div>
+
+      <div class="dif-card">
+        <div class="dif-icon">🏆</div>
+        <div class="dif-title">Equipamentos Premium</div>
+        <div class="dif-desc">Aparelhos de última geração, sempre funcionando e em grande quantidade. Você treina no que quer, quando quer, sem espera.</div>
+        <span class="dif-tag">Top de linha</span>
+      </div>
+
+      <div class="dif-card">
+        <div class="dif-icon">📱</div>
+        <div class="dif-title">Reserva de Horário pelo App</div>
+        <div class="dif-desc">Reserve seu horário e o professor já sabe que você vem. Controle de vagas garante que a academia nunca lote — chega, treina, vai embora feliz.</div>
+        <span class="dif-tag">Sem lotação</span>
+      </div>
+
+      <div class="dif-card">
+        <div class="dif-icon">🤸</div>
+        <div class="dif-title">Aulas Coletivas Inclusas</div>
+        <div class="dif-desc">Yoga, Pilates, Dança, Funcional, Cárdio, Força, Alongamento, Mobilidade e Meditação. Tudo incluso no mesmo plano de musculação.</div>
+        <span class="dif-tag">+9 modalidades</span>
+      </div>
+
+      <div class="dif-card">
+        <div class="dif-icon">📍</div>
+        <div class="dif-title">Coração do Trindade</div>
+        <div class="dif-desc">Localização privilegiada na Rua Cônego Bernardo, no bairro mais central de Floripa. Perto da UFSC, fácil de chegar de qualquer ponto da ilha.</div>
+        <span class="dif-tag">Localização top</span>
+      </div>
+
+      <div class="dif-card">
+        <div class="dif-icon">🔄</div>
+        <div class="dif-title">Treino Renovado Ilimitado</div>
+        <div class="dif-desc">Cansou do treino? Fale com o professor e renove quando quiser, sem cobranças extras. Seu treino evolui junto com você.</div>
+        <span class="dif-tag">Sem custo adicional</span>
+      </div>
+
+      <div class="dif-card">
+        <div class="dif-icon">🌿</div>
+        <div class="dif-title">Ambiente Acolhedor</div>
+        <div class="dif-desc">Academia criada para quem ainda não gosta de academia. Sem formalidade, sem julgamento — só você, a equipe e seu objetivo.</div>
+        <span class="dif-tag">10 anos de história</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== MODALIDADES ===== -->
+<section id="modalidades">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Nossas modalidades</div>
+      <h2>Um plano. Tudo incluso.</h2>
+      <p>Músculação, aulas em grupo e Pilates — tudo disponível para você dentro da Run.</p>
+    </div>
+
+    <div class="modal-grid">
+
+      <div class="modal-card">
+        <div class="modal-thumb">
+          <img src="assets/modais/musculacao.jpg" alt="Musculação e Funcional na Run" style="width:100%;height:100%;object-fit:cover;display:block;" />
+        </div>
+        <div class="modal-body">
+          <div class="modal-title">Musculação & Funcional</div>
+          <div class="modal-desc">
+            Treino semi-personalizado com professor dedicado a no máximo 9 alunos por turma. Reserva de horário pelo app, sem lotação, com acompanhamento próximo do início ao fim.
+          </div>
+          <div class="modal-features">
+            <span class="modal-feat-tag">Semi-personalizado</span>
+            <span class="modal-feat-tag">Reserva pelo app</span>
+            <span class="modal-feat-tag">9 alunos/prof.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-card">
+        <div class="modal-thumb">
+          <img src="assets/modais/coletivas.jpg" alt="Aulas em Grupo na Run" style="width:100%;height:100%;object-fit:cover;display:block;" />
+        </div>
+        <div class="modal-body">
+          <div class="modal-title">Aulas em Grupo</div>
+          <div class="modal-desc">
+            Yoga, Pilates, Dança, Funcional, Cárdio, Força & Core, Alongamento, Mobilidade e Meditação. Aulas transmitidas ao vivo pelo YouTube quando você não puder ir presencialmente.
+          </div>
+          <div class="modal-features">
+            <span class="modal-feat-tag">+9 modalidades</span>
+            <span class="modal-feat-tag">Ao vivo no YouTube</span>
+            <span class="modal-feat-tag">Todos os níveis</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-card">
+        <div class="modal-thumb">
+          <img src="assets/modais/pilates.jpg" alt="Pilates Estúdio na Run" style="width:100%;height:100%;object-fit:cover;display:block;" />
+        </div>
+        <div class="modal-body">
+          <div class="modal-title">Pilates Estúdio</div>
+          <div class="modal-desc">
+            Estúdio de Pilates equipado com os melhores acessórios do mercado. Instrutores altamente qualificados, sessões personalizadas para todos os níveis — ideal para reabilitação e performance.
+          </div>
+          <div class="modal-features">
+            <span class="modal-feat-tag">Todos os níveis</span>
+            <span class="modal-feat-tag">Reabilitação</span>
+            <span class="modal-feat-tag">Alta performance</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="text-align:center;margin-top:40px;">
+      <a class="btn-primary" href="https://wa.me/5548996003372?text=Ol%C3%A1%2C+vim+atrav%C3%A9s+do+site+da+Run%2C+e+gostaria+de+agendar+uma+aula+experimental%21" target="_blank" rel="noopener">
+        Quero conhecer pessoalmente →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DEPOIMENTOS ===== -->
+<section id="depoimentos">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">O que dizem os alunos</div>
+      <h2>Resultados reais de pessoas reais</h2>
+      <p>Mais de 10 anos transformando rotinas em Florianópolis. Veja o que quem já treina conosco fala.</p>
+    </div>
+
+    <div class="dep-grid">
+
+      <div class="dep-card">
+        <div class="dep-stars">
+          <span>★★★★★</span>
+        </div>
+        <div class="dep-text">
+          "A Run mudou minha relação com a atividade física. Os professores são atenciosos de verdade — percebo que me conhecem pelo nome, sabem meu treino, me motivam. Nada a ver com academia de rede."
+        </div>
+        <div class="dep-author">
+          <div class="dep-avatar">AM</div>
+          <div>
+            <div class="dep-name">Ana M.</div>
+            <div class="dep-role">Aluna há 2 anos</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dep-card">
+        <div class="dep-stars">
+          <span>★★★★★</span>
+        </div>
+        <div class="dep-text">
+          "Estacionamento grátis faz toda a diferença! Além disso, nunca tem fila pra aparelho. A bioimpedância é liberada quando quero — ótimo pra acompanhar os resultados de perto."
+        </div>
+        <div class="dep-author">
+          <div class="dep-avatar">GS</div>
+          <div>
+            <div class="dep-name">Gabriel S.</div>
+            <div class="dep-role">Aluno há 1 ano</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dep-card">
+        <div class="dep-stars">
+          <span>★★★★★</span>
+        </div>
+        <div class="dep-text">
+          "Comecei sem gostar de academia e hoje não consigo ficar sem. O ambiente é totalmente diferente — acolhedor, sem julgamento. As aulas em grupo de yoga e pilates são incríveis também!"
+        </div>
+        <div class="dep-author">
+          <div class="dep-avatar">LC</div>
+          <div>
+            <div class="dep-name">Larissa C.</div>
+            <div class="dep-role">Aluna há 8 meses</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="dep-google">
+      <svg width="16" height="16" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+      <span class="dep-google-label">Avaliações verificadas no Google · Nota 4.9 ⭐</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LOCALIZAÇÃO ===== -->
+<section id="localizacao">
+  <div class="container">
+    <div class="loc-grid">
+
+      <div>
+        <div class="section-label">Onde nos encontrar</div>
+        <h2>No coração do Trindade</h2>
+        <p>Localização privilegiada, fácil de chegar e ainda com estacionamento coberto gratuito para nossos alunos.</p>
+
+        <div class="loc-details">
+          <div class="loc-item">
+            <div class="loc-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            </div>
+            <div>
+              <div class="loc-item-label">Endereço</div>
+              <div class="loc-item-value">Rua Cônego Bernardo, 57 — Trindade, Florianópolis/SC</div>
+            </div>
+          </div>
+          <div class="loc-item">
+            <div class="loc-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.18 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.71 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.91.35 1.85.58 2.81.71A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="loc-item-label">WhatsApp</div>
+              <div class="loc-item-value">(48) 99600-3372</div>
+            </div>
+          </div>
+          <div class="loc-item">
+            <div class="loc-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <div>
+              <div class="loc-item-label">Estacionamento</div>
+              <div class="loc-item-value">Coberto e gratuito para alunos</div>
+            </div>
+          </div>
+          <div class="loc-item">
+            <div class="loc-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <div>
+              <div class="loc-item-label">Referência</div>
+              <div class="loc-item-value">Próximo à UFSC — Campus Trindade</div>
+            </div>
+          </div>
+        </div>
+
+        <a class="btn-primary" href="https://wa.me/5548996003372?text=Ol%C3%A1%2C+vim+atrav%C3%A9s+do+site+da+Run%2C+e+gostaria+de+agendar+uma+aula+experimental%21" target="_blank" rel="noopener">
+          Agendar visita pelo WhatsApp
+        </a>
+      </div>
+
+      <div class="map-box">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3536.2!2d-48.5089!3d-27.5970!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sRua+C%C3%B4nego+Bernardo%2C+57%2C+Trindade%2C+Florian%C3%B3polis!5e0!3m2!1spt-BR!2sbr!4v1"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Localização Run Fitness Club">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA FINAL ===== -->
+<section id="cta-final">
+  <div class="cta-glow"></div>
+  <div class="container">
+    <div class="badge">Oferta limitada</div>
+    <h2>Sua primeira aula é<br/><span>completamente gratuita</span></h2>
+    <p>
+      Venha conhecer pessoalmente. Sem cartão, sem compromisso.
+      Experimente a diferença de treinar em uma academia feita do jeito certo.
+    </p>
+
+    <a class="btn-primary" style="font-size:17px;padding:20px 48px;" href="https://wa.me/5548996003372?text=Ol%C3%A1%2C+vim+atrav%C3%A9s+do+site+da+Run%2C+e+gostaria+de+agendar+uma+aula+experimental%21" target="_blank" rel="noopener">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+      Agendar Minha Aula Grátis Agora
+    </a>
+
+    <div class="cta-perks">
+      <div class="cta-perk"><span class="cta-perk-dot">✓</span> Sem compromisso</div>
+      <div class="cta-perk"><span class="cta-perk-dot">✓</span> Sem cartão de crédito</div>
+      <div class="cta-perk"><span class="cta-perk-dot">✓</span> Resposta rápida no WhatsApp</div>
+      <div class="cta-perk"><span class="cta-perk-dot">✓</span> Estacionamento grátis</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <img src="assets/logo.png" alt="Run Fitness Club" style="height:28px;width:auto;filter:brightness(0) invert(1);margin-bottom:8px;display:block;" />
+        <div class="footer-copy">© 2024 Run Fitness Club · Trindade, Florianópolis/SC</div>
+      </div>
+
+      <div class="footer-socials">
+        <a class="social-btn" href="https://wa.me/5548996003372" target="_blank" rel="noopener" title="WhatsApp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        </a>
+        <a class="social-btn" href="https://instagram.com/runfitnessclub" target="_blank" rel="noopener" title="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a class="social-btn" href="https://facebook.com/runfitnessoficial" target="_blank" rel="noopener" title="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://runfitnessclub.com.br/politica-de-privacidade" target="_blank">Privacidade</a>
+        <a href="mailto:contato@runfitnessclub.com.br">Contato</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== WHATSAPP FLUTUANTE ===== -->
+<a class="wpp-float" href="https://wa.me/5548996003372?text=Ol%C3%A1%2C+vim+atrav%C3%A9s+do+site+da+Run%2C+e+gostaria+de+agendar+uma+aula+experimental%21" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+  <span>Agendar Aula Grátis</span>
+</a>
+
+<!-- ===== SCRIPTS ===== -->
+<script>
+  /* ---------- HERO SLIDESHOW ---------- */
+  (function () {
+    const slides   = document.querySelectorAll('.slide');
+    const dotsWrap = document.getElementById('slideDots');
+    const progress = document.getElementById('slideProgress');
+    const DURATION = 5000; // ms por slide
+    let current = 0;
+    let timer;
+    let progressTimer;
+
+    // Cria dots
+    slides.forEach((_, i) => {
+      const dot = document.createElement('button');
+      dot.className = 'slide-dot' + (i === 0 ? ' active' : '');
+      dot.setAttribute('aria-label', 'Slide ' + (i + 1));
+      dot.addEventListener('click', () => goTo(i));
+      dotsWrap.appendChild(dot);
+    });
+
+    function goTo(idx) {
+      slides[current].classList.remove('active');
+      dotsWrap.children[current].classList.remove('active');
+      current = (idx + slides.length) % slides.length;
+      slides[current].classList.add('active');
+      dotsWrap.children[current].classList.add('active');
+      restartProgress();
+    }
+
+    function next() { goTo(current + 1); }
+
+    function restartProgress() {
+      clearInterval(timer);
+      clearInterval(progressTimer);
+      progress.style.transition = 'none';
+      progress.style.width = '0%';
+
+      // Força reflow
+      progress.offsetHeight;
+
+      progress.style.transition = `width ${DURATION}ms linear`;
+      progress.style.width = '100%';
+
+      timer = setTimeout(next, DURATION);
+    }
+
+    restartProgress();
+  })();
+
+  /* ---------- SCROLL ANIMATIONS ---------- */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.dif-card, .modal-card, .dep-card, .problem-item, .solution-item').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+    observer.observe(el);
+  });
+
+  /* ---------- HEADER SCROLL ---------- */
+  window.addEventListener('scroll', () => {
+    const header = document.querySelector('header');
+    header.style.background = window.scrollY > 60
+      ? 'rgba(10,10,10,0.98)'
+      : 'rgba(10,10,10,0.92)';
+  });
+</script>
+
+</body>
+</html>
